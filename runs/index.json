@@ -1,5 +1,25 @@
 [
  {
+  "file": "2026-12-24T13_16_01Z-main-fe6bc539.json",
+  "meta": {
+   "date": "2026-12-24T13:16:01Z",
+   "freetype": "VER-2-13-3",
+   "harfbuzz": "14.6.0",
+   "ref": "main",
+   "repo": "https://github.com/googlefonts/fontations",
+   "sha": "fe6bc5393dc38296dc677be75835c51b3203a87e"
+  },
+  "build_failed": false,
+  "totals": {
+   "glyphs": 159705,
+   "match": 150429,
+   "off_by_one": 779,
+   "mismatch": 8497,
+   "advance": 448,
+   "errors": 0
+  }
+ },
+ {
   "file": "2026-12-23T13_07_09Z-main-cf0a9e07.json",
   "meta": {
    "date": "2026-12-23T13:07:09Z",
